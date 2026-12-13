@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.2](https://github.com/k1LoW/glibctext/compare/v0.1.1...v0.1.2) - 2026-12-13
+
+- build(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 in /devtools by @dependabot[bot] in https://github.com/k1LoW/glibctext/pull/7
+
 ## [v0.1.1](https://github.com/k1LoW/glibctext/compare/v0.1.0...v0.1.1) - 2026-11-18
 
 - build(deps): bump go.opentelemetry.io/otel/trace from 1.44.0 to 1.47.0 in /devtools by @dependabot[bot] in https://github.com/k1LoW/glibctext/pull/5
